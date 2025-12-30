@@ -12,7 +12,7 @@
 + Computer Science Graduate from SRM
 ```
 
-🔭 **Currently Exploring:** Embedded systems programming and Freelancing  
+🔭 **Currently Exploring:** Embedded Systems, DevOps, and AI/ML
 
 📫 **Reach out:** [me@notcoderguy.com](mailto:me@notcoderguy.com) | [Website](https://notcoderguy.com)
 
@@ -22,13 +22,20 @@
 
 #### **Embedded Systems**
 
-![Yocto](https://img.shields.io/badge/yocto-%2305122A.svg?style=for-the-badge&logo=yocto&logoColor=white)
-![BitBake](https://img.shields.io/badge/bitbake-%2305122A.svg?style=for-the-badge&logo=bitbake&logoColor=white)
+![Yocto](https://img.shields.io/badge/yocto-%2305122A.svg?style=for-the-badge&logo=linux&logoColor=white)
+![BitBake](https://img.shields.io/badge/bitbake-%2305122A.svg?style=for-the-badge&logo=bit&logoColor=white)
 ![QEMU](https://img.shields.io/badge/qemu-%2305122A.svg?style=for-the-badge&logo=qemu&logoColor=white)
-![DevContainer](https://img.shields.io/badge/devcontainer-%2305122A.svg?style=for-the-badge&logo=devcontainer&logoColor=white)
-![Conan](https://img.shields.io/badge/conan-%2305122A.svg?style=for-the-badge&logo=conan&logoColor=white)
 ![CMake](https://img.shields.io/badge/CMake-%2305122A.svg?style=for-the-badge&logo=cmake&logoColor=white)
-![GDB](https://img.shields.io/badge/gdb-%2305122A.svg?style=for-the-badge&logo=gdb&logoColor=white)
+![GDB](https://img.shields.io/badge/gdb-%2305122A.svg?style=for-the-badge)
+![Adaptive AUTOSAR](https://img.shields.io/badge/Adaptive_AUTOSAR-%2305122A.svg?style=for-the-badge)
+![QNX](https://img.shields.io/badge/QNX-%2305122A.svg?style=for-the-badge)
+![Embedded C](https://img.shields.io/badge/Embedded_C-%2305122A.svg?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/c++-%2305122A.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![Python](https://img.shields.io/badge/python-%2305122A.svg?style=for-the-badge&logo=python&logoColor=white)
+![MISRA C](https://img.shields.io/badge/MISRA_C-%2305122A.svg?style=for-the-badge)
+![CAN](https://img.shields.io/badge/CAN-%2305122A.svg?style=for-the-badge)
+![ProtoBuf](https://img.shields.io/badge/protobuf-%2305122A.svg?style=for-the-badge&logo=protocol-buffers&logoColor=white)
+
 
 #### **DevOps**
 
@@ -38,6 +45,9 @@
 ![Shell](https://img.shields.io/badge/shell-%2305122A.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)
 ![Git](https://img.shields.io/badge/git-%2305122A.svg?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/githubactions-%2305122A.svg?style=for-the-badge&logo=githubactions&logoColor=white)
+![Artifactory](https://img.shields.io/badge/Artifactory-%2305122A.svg?style=for-the-badge&logo=JFrog&logoColor=white)
+![DevContainer](https://img.shields.io/badge/devcontainer-%2305122A.svg?style=for-the-badge&logo=docker&logoColor=white)
+![Conan](https://img.shields.io/badge/conan-%2305122A.svg?style=for-the-badge&logo=conan&logoColor=white)
 
 #### **Web Stack**
 
@@ -48,6 +58,7 @@
 ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2305122A.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
 ![Vite](https://img.shields.io/badge/vite-%2305122A.svg?style=for-the-badge&logo=vite&logoColor=white)
 ![Tauri](https://img.shields.io/badge/tauri-%2305122A.svg?style=for-the-badge&logo=tauri&logoColor=white)
+![Docusaurus](https://img.shields.io/badge/Docusaurus-%2305122A.svg?style=for-the-badge&logo=docusaurus&logoColor=white)
 
 #### **Databases**
 
