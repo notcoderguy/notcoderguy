@@ -14,7 +14,7 @@
 
 🔭 **Currently Exploring:** Embedded Systems, DevOps, and AI/ML
 
-📫 **Reach out:** [me@notcoderguy.com](mailto:me@notcoderguy.com) | [Website](https://notcoderguy.com)
+📫 **Reach out:** [itsvasugrover@gmail.com](mailto:itsvasugrover@gmail.com) | [Website](https://notcoderguy.com)
 
 ---
 
