@@ -14,7 +14,7 @@
 
 🔭 **Currently Exploring:** Embedded Systems, DevOps, and AI/ML
 
-📫 **Reach out:** [itsvasugrover@gmail.com](mailto:itsvasugrover@gmail.com) | [Website](https://notcoderguy.com)
+📫 **Reach out:** [itsvasugrover@gmail.com](mailto:itsvasugrover@gmail.com) | [Website](https://itsvasugrover.com)
 
 ---
 
@@ -58,7 +58,6 @@
 ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2305122A.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
 ![Vite](https://img.shields.io/badge/vite-%2305122A.svg?style=for-the-badge&logo=vite&logoColor=white)
 ![Tauri](https://img.shields.io/badge/tauri-%2305122A.svg?style=for-the-badge&logo=tauri&logoColor=white)
-![Docusaurus](https://img.shields.io/badge/Docusaurus-%2305122A.svg?style=for-the-badge&logo=docusaurus&logoColor=white)
 
 #### **Databases**
 
@@ -66,13 +65,15 @@
 ![Postgres](https://img.shields.io/badge/postgres-%2305122A.svg?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Sqlite](https://img.shields.io/badge/sqlite-%2305122A.svg?style=for-the-badge&logo=sqlite&logoColor=white)
 ![Redis](https://img.shields.io/badge/redis-%2305122A.svg?style=for-the-badge&logo=redis&logoColor=white)
+![Pinecone](https://img.shields.io/badge/pinecone-%2305122A.svg?style=for-the-badge&logo=pinecone&logoColor=white)
+
 
 ---
 
 ### 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://count.getloli.com/get/@:notcoderguy?theme=gelbooru" alt="Profile Visits" width="50%"/>
+  <img src="https://count.getloli.com/get/@itsvasugrover?theme=gelbooru" alt="Profile Visits" width="50%"/>
   <br><br>
 </div>
 
